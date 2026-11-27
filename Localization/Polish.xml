@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<infotexts language="Polish" nowhitespace="false" translatedname="Polski">
+  <MoreInfoWalls.Hud.Enabled>Ściany · Wł.</MoreInfoWalls.Hud.Enabled>
+  <MoreInfoWalls.Hud.Hidden>Ściany · Wył.</MoreInfoWalls.Hud.Hidden>
+  <MoreInfoWalls.Hud.Disabled>Mod wyłączony</MoreInfoWalls.Hud.Disabled>
+  <MoreInfoWalls.Hud.Hotkey>Tymczasowo</MoreInfoWalls.Hud.Hotkey>
+  <MoreInfoWalls.Hud.Move>Przeciągnij</MoreInfoWalls.Hud.Move>
+  <MoreInfoWalls.Hud.ToggleTip>Włącza lub wyłącza paski wytrzymałości ścian. Przytrzymaj przypisany klawisz, aby wyświetlić je na chwilę.</MoreInfoWalls.Hud.ToggleTip>
+  <MoreInfoWalls.Hud.SettingsTip>Ustawienia wytrzymałości ścian</MoreInfoWalls.Hud.SettingsTip>
+  <MoreInfoWalls.Hud.MoveTip>Przeciągnij przycisk wytrzymałości ścian. Kliknij prawym przyciskiem myszy lub naciśnij Esc, aby anulować.</MoreInfoWalls.Hud.MoveTip>
+  <MoreInfoWalls.Panel.Title>Wytrzymałość ścian</MoreInfoWalls.Panel.Title>
+  <MoreInfoWalls.Panel.Enable>Włącz mod</MoreInfoWalls.Panel.Enable>
+  <MoreInfoWalls.Panel.EnableTip>Włącza paski wytrzymałości ścian i klawisz skrótu.</MoreInfoWalls.Panel.EnableTip>
+  <MoreInfoWalls.Panel.FairPlay>Tryb fair play</MoreInfoWalls.Panel.FairPlay>
+  <MoreInfoWalls.Panel.FairPlayTip>Pokazuje wytrzymałość tylko tych sekcji na ekranie, które postać widzi bezpośrednio.</MoreInfoWalls.Panel.FairPlayTip>
+  <MoreInfoWalls.Panel.OnlySub>Tylko wewnątrz okrętu</MoreInfoWalls.Panel.OnlySub>
+  <MoreInfoWalls.Panel.OnlySubTip>Ukrywa paski wytrzymałości ścian, gdy postać jest poza okrętem podwodnym.</MoreInfoWalls.Panel.OnlySubTip>
+  <MoreInfoWalls.Panel.Hotkey>Przytrzymaj</MoreInfoWalls.Panel.Hotkey>
+  <MoreInfoWalls.Panel.HotkeyTip>Kliknij i naciśnij nowy klawisz. Naciśnij Esc, aby anulować.</MoreInfoWalls.Panel.HotkeyTip>
+  <MoreInfoWalls.Panel.PressKey>Naciśnij klawisz…</MoreInfoWalls.Panel.PressKey>
+  <MoreInfoWalls.Panel.Move>Przesuń pasek</MoreInfoWalls.Panel.Move>
+  <MoreInfoWalls.Panel.Reset>Przywróć pozycję</MoreInfoWalls.Panel.Reset>
+</infotexts>

@@ -1,5 +1,11 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <contentpackage name="More Info Walls" modversion="0.6.1" corepackage="False" steamworkshopid="3750211352" gameversion="1.15.33.2" AccentColor="{R:255 G:255 B:255 A:255}">
   <Other file="%ModDir%/ModConfig.xml" />
   <Text file="%ModDir%/Localization/English.xml" />
+  <Text file="%ModDir%/Localization/Russian.xml" />
+  <Text file="%ModDir%/Localization/SimplifiedChinese.xml" />
+  <Text file="%ModDir%/Localization/CastilianSpanish.xml" />
+  <Text file="%ModDir%/Localization/LatinamericanSpanish.xml" />
+  <Text file="%ModDir%/Localization/BrazilianPortuguese.xml" />
+  <Text file="%ModDir%/Localization/Polish.xml" />
 </contentpackage>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<infotexts language="Simplified Chinese" nowhitespace="true" translatedname="简体中文">
+  <MoreInfoWalls.Hud.Enabled>墙体 · 开启</MoreInfoWalls.Hud.Enabled>
+  <MoreInfoWalls.Hud.Hidden>墙体 · 隐藏</MoreInfoWalls.Hud.Hidden>
+  <MoreInfoWalls.Hud.Disabled>模组已禁用</MoreInfoWalls.Hud.Disabled>
+  <MoreInfoWalls.Hud.Hotkey>临时显示</MoreInfoWalls.Hud.Hotkey>
+  <MoreInfoWalls.Hud.Move>拖动工具栏</MoreInfoWalls.Hud.Move>
+  <MoreInfoWalls.Hud.ToggleTip>切换墙体耐久条。按住设定的快捷键可临时显示。</MoreInfoWalls.Hud.ToggleTip>
+  <MoreInfoWalls.Hud.SettingsTip>墙体耐久设置</MoreInfoWalls.Hud.SettingsTip>
+  <MoreInfoWalls.Hud.MoveTip>拖动墙体耐久按钮。右键单击或按 Esc 取消。</MoreInfoWalls.Hud.MoveTip>
+  <MoreInfoWalls.Panel.Title>墙体耐久</MoreInfoWalls.Panel.Title>
+  <MoreInfoWalls.Panel.Enable>启用模组</MoreInfoWalls.Panel.Enable>
+  <MoreInfoWalls.Panel.EnableTip>启用墙体耐久条和快捷键。</MoreInfoWalls.Panel.EnableTip>
+  <MoreInfoWalls.Panel.FairPlay>公平模式</MoreInfoWalls.Panel.FairPlay>
+  <MoreInfoWalls.Panel.FairPlayTip>仅显示屏幕内且角色能够直接看到的墙体区段耐久度。</MoreInfoWalls.Panel.FairPlayTip>
+  <MoreInfoWalls.Panel.OnlySub>仅在潜艇内显示</MoreInfoWalls.Panel.OnlySub>
+  <MoreInfoWalls.Panel.OnlySubTip>角色离开潜艇时隐藏墙体耐久条。</MoreInfoWalls.Panel.OnlySubTip>
+  <MoreInfoWalls.Panel.Hotkey>按住以显示</MoreInfoWalls.Panel.Hotkey>
+  <MoreInfoWalls.Panel.HotkeyTip>单击后按下新的快捷键，按 Esc 取消。</MoreInfoWalls.Panel.HotkeyTip>
+  <MoreInfoWalls.Panel.PressKey>请按一个键…</MoreInfoWalls.Panel.PressKey>
+  <MoreInfoWalls.Panel.Move>移动工具栏</MoreInfoWalls.Panel.Move>
+  <MoreInfoWalls.Panel.Reset>重置位置</MoreInfoWalls.Panel.Reset>
+</infotexts>
