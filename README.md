@@ -1,5 +1,7 @@
 # More Info Walls
 
+**English** · [Русский](READMEru.md) · [简体中文](READMEzh-CN.md) · [Español (España)](READMEes-ES.md) · [Español (Latinoamérica)](READMEes-419.md) · [Português (Brasil)](READMEpt-BR.md) · [Polski](READMEpl.md)
+
 A client-side Barotrauma mod that displays the durability of damaged submarine wall sections on the HUD.
 
 - The indicators are visible by default. If you hide them, hold Left Alt to show them temporarily. You can change the key in the mod's settings.

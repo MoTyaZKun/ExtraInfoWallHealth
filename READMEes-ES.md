@@ -1,0 +1,17 @@
+# More Info Walls
+
+[English](README.md) · [Русский](READMEru.md) · [简体中文](READMEzh-CN.md) · **Español (España)** · [Español (Latinoamérica)](READMEes-419.md) · [Português (Brasil)](READMEpt-BR.md) · [Polski](READMEpl.md)
+
+Mod de cliente para Barotrauma que muestra en el HUD la resistencia de las secciones dañadas de las paredes del submarino.
+
+- Los indicadores se muestran por defecto. Si los ocultas, mantén pulsada la tecla Alt izquierda para verlos temporalmente. Puedes cambiar la tecla en los ajustes del mod.
+- El modo de juego limpio solo muestra indicadores para las secciones que tu personaje puede ver directamente.
+- Puedes mover la barra de herramientas y ocultar los indicadores cuando tu personaje esté fuera de un submarino.
+
+## Instalación
+
+1. Instala LuaCsForBarotrauma y activa la opción `Are C# mods allowed` en sus ajustes.
+2. Suscríbete al mod en Steam Workshop o copia `CSharp`, `Localization`, `filelist.xml` y `ModConfig.xml` de este repositorio en `Barotrauma/LocalMods/More Info Walls`.
+3. Activa More Info Walls en la lista de mods del juego.
+
+[More Info Walls en Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3750211352)

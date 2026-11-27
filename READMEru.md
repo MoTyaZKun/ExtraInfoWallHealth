@@ -1,0 +1,17 @@
+# More Info Walls
+
+[English](README.md) · **Русский** · [简体中文](READMEzh-CN.md) · [Español (España)](READMEes-ES.md) · [Español (Latinoamérica)](READMEes-419.md) · [Português (Brasil)](READMEpt-BR.md) · [Polski](READMEpl.md)
+
+Клиентский мод для Barotrauma, который показывает прочность повреждённых секций стен подлодки на игровом HUD.
+
+- По умолчанию индикаторы видны. Если их скрыть, удерживайте левый Alt, чтобы временно показать их. Клавишу можно изменить в настройках мода.
+- В «Честном режиме» индикаторы появляются только у секций, которые персонаж видит напрямую.
+- Панель мода можно переместить, а индикаторы — скрывать, пока персонаж находится вне подлодки.
+
+## Установка
+
+1. Установите LuaCsForBarotrauma и включите в его настройках параметр `Are C# mods allowed`.
+2. Подпишитесь на мод в Мастерской Steam или скопируйте `CSharp`, `Localization`, `filelist.xml` и `ModConfig.xml` из этого репозитория в `Barotrauma/LocalMods/More Info Walls`.
+3. Включите More Info Walls в списке модов игры.
+
+[More Info Walls в Мастерской Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3750211352)
