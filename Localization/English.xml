@@ -6,16 +6,16 @@
   <MoreInfoWalls.Hud.Hotkey>Temporary</MoreInfoWalls.Hud.Hotkey>
   <MoreInfoWalls.Hud.Move>Drag to move</MoreInfoWalls.Hud.Move>
   <MoreInfoWalls.Hud.ToggleTip>Toggle wall health bars.</MoreInfoWalls.Hud.ToggleTip>
-  <MoreInfoWalls.Hud.SettingsTip>Wall health settings</MoreInfoWalls.Hud.SettingsTip>
+  <MoreInfoWalls.Hud.SettingsTip>Wall health indicator settings</MoreInfoWalls.Hud.SettingsTip>
   <MoreInfoWalls.Hud.MoveTip>Drag the wall health button. Right-click or press Esc to cancel.</MoreInfoWalls.Hud.MoveTip>
-  <MoreInfoWalls.Panel.Title>Wall health</MoreInfoWalls.Panel.Title>
+  <MoreInfoWalls.Panel.Title>Wall health indicators</MoreInfoWalls.Panel.Title>
   <MoreInfoWalls.Panel.Enable>Hotkey mode</MoreInfoWalls.Panel.Enable>
   <MoreInfoWalls.Panel.EnableTip>Show indicators only while the assigned key is held.</MoreInfoWalls.Panel.EnableTip>
   <MoreInfoWalls.Panel.FairPlay>Require line of sight</MoreInfoWalls.Panel.FairPlay>
   <MoreInfoWalls.Panel.FairPlayTip>Show wall health only for sections on screen that your character can see directly.</MoreInfoWalls.Panel.FairPlayTip>
   <MoreInfoWalls.Panel.OnlySub>Only while on a submarine</MoreInfoWalls.Panel.OnlySub>
   <MoreInfoWalls.Panel.OnlySubTip>Hide the wall health overlay when your character is outside a submarine.</MoreInfoWalls.Panel.OnlySubTip>
-  <MoreInfoWalls.Panel.Hotkey>Hold to show</MoreInfoWalls.Panel.Hotkey>
+  <MoreInfoWalls.Panel.Hotkey>Hotkey</MoreInfoWalls.Panel.Hotkey>
   <MoreInfoWalls.Panel.HotkeyTip>Click and press a new key. Esc cancels.</MoreInfoWalls.Panel.HotkeyTip>
   <MoreInfoWalls.Panel.PressKey>Press a key…</MoreInfoWalls.Panel.PressKey>
   <MoreInfoWalls.Panel.Move>Move toolbar</MoreInfoWalls.Panel.Move>

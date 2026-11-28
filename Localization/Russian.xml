@@ -6,7 +6,7 @@
   <MoreInfoWalls.Hud.Hotkey>Временно</MoreInfoWalls.Hud.Hotkey>
   <MoreInfoWalls.Hud.Move>Перетащите</MoreInfoWalls.Hud.Move>
   <MoreInfoWalls.Hud.ToggleTip>Переключить полоски прочности стен.</MoreInfoWalls.Hud.ToggleTip>
-  <MoreInfoWalls.Hud.SettingsTip>Настройки прочности стен</MoreInfoWalls.Hud.SettingsTip>
+  <MoreInfoWalls.Hud.SettingsTip>Настройки меток прочности стен</MoreInfoWalls.Hud.SettingsTip>
   <MoreInfoWalls.Hud.MoveTip>Перетащите кнопку прочности стен. Для отмены нажмите Esc или правую кнопку мыши.</MoreInfoWalls.Hud.MoveTip>
   <MoreInfoWalls.Panel.Title>Метки прочности стен</MoreInfoWalls.Panel.Title>
   <MoreInfoWalls.Panel.Enable>Режим по клавише</MoreInfoWalls.Panel.Enable>
@@ -16,7 +16,7 @@
   <MoreInfoWalls.Panel.OnlySub>Только на подлодке</MoreInfoWalls.Panel.OnlySub>
   <MoreInfoWalls.Panel.OnlySubTip>Скрывать полоски прочности стен, когда персонаж находится вне подлодки.</MoreInfoWalls.Panel.OnlySubTip>
   <MoreInfoWalls.Panel.Hotkey>Клавиша</MoreInfoWalls.Panel.Hotkey>
-  <MoreInfoWalls.Panel.HotkeyTip>Удерживайте клавишу для показа полосок. Нажмите кнопку, чтобы переназначить её. Esc отменяет выбор.</MoreInfoWalls.Panel.HotkeyTip>
+  <MoreInfoWalls.Panel.HotkeyTip>Нажмите кнопку и назначьте новую клавишу. Esc отменяет выбор.</MoreInfoWalls.Panel.HotkeyTip>
   <MoreInfoWalls.Panel.PressKey>Нажмите клавишу…</MoreInfoWalls.Panel.PressKey>
   <MoreInfoWalls.Panel.Move>Переместить</MoreInfoWalls.Panel.Move>
   <MoreInfoWalls.Panel.Reset>Сброс позиции</MoreInfoWalls.Panel.Reset>

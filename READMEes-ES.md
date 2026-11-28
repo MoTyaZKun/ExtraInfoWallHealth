@@ -4,13 +4,13 @@
 
 Mod de cliente para Barotrauma que muestra en el HUD la resistencia de las secciones dañadas de las paredes del submarino.
 
-- Usa el botón del HUD para mostrar u ocultar las barras. En el modo por tecla, solo aparecen mientras mantienes pulsada la tecla asignada (Alt izquierdo por defecto). Al desactivar este modo, se recupera la visualización permanente.
+- Usa el botón del HUD para mostrar u ocultar las barras. En el modo por tecla, solo aparecen mientras mantienes pulsada la tecla asignada (Alt izquierdo por defecto). Al desactivar este modo, se recupera la visualización permanente. Selecciona «Tecla asignada» en los ajustes para reasignarla.
 - La opción «Requerir línea de visión» limita los indicadores a las secciones que tu personaje puede ver directamente.
 - Puedes mover la barra de herramientas y ocultar los indicadores cuando tu personaje esté fuera de un submarino.
 
 ## Instalación
 
-1. Instala LuaCsForBarotrauma y activa la opción `Are C# mods allowed` en sus ajustes.
+1. Instala [LuaCsForBarotrauma](https://steamcommunity.com/sharedfiles/filedetails/?id=2559634234) y activa la opción `Are C# mods allowed` en sus ajustes.
 2. Suscríbete al mod en Steam Workshop o copia `CSharp`, `Localization`, `filelist.xml` y `ModConfig.xml` de este repositorio en `Barotrauma/LocalMods/More Info Walls`.
 3. Activa More Info Walls en la lista de mods del juego.
 

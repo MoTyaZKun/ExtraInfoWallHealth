@@ -4,13 +4,13 @@
 
 A client-side Barotrauma mod that displays the durability of damaged submarine wall sections on the HUD.
 
-- Use the HUD button to toggle the bars. In Hotkey mode, they appear only while you hold the assigned key (Left Alt by default). Turning off Hotkey mode restores persistent display.
+- Use the HUD button to toggle the bars. In Hotkey mode, they appear only while you hold the assigned key (Left Alt by default). Turning off Hotkey mode restores persistent display. Select **Hotkey** in the settings to rebind it.
 - Require line of sight limits indicators to sections your character can see directly.
 - You can move the toolbar and choose to hide the indicators while your character is outside a submarine.
 
 ## Installation
 
-1. Install LuaCsForBarotrauma and enable `Are C# mods allowed` in its settings.
+1. Install [LuaCsForBarotrauma](https://steamcommunity.com/sharedfiles/filedetails/?id=2559634234) and enable `Are C# mods allowed` in its settings.
 2. Subscribe to the mod on the Steam Workshop, or copy `CSharp`, `Localization`, `filelist.xml`, and `ModConfig.xml` from this repository into `Barotrauma/LocalMods/More Info Walls`.
 3. Enable More Info Walls in the game's mod list.
 

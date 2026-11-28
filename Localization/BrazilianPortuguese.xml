@@ -6,17 +6,17 @@
   <MoreInfoWalls.Hud.Hotkey>Temporário</MoreInfoWalls.Hud.Hotkey>
   <MoreInfoWalls.Hud.Move>Arraste para mover</MoreInfoWalls.Hud.Move>
   <MoreInfoWalls.Hud.ToggleTip>Mostra ou oculta as barras de integridade das paredes.</MoreInfoWalls.Hud.ToggleTip>
-  <MoreInfoWalls.Hud.SettingsTip>Configurações de integridade das paredes</MoreInfoWalls.Hud.SettingsTip>
+  <MoreInfoWalls.Hud.SettingsTip>Configurações dos indicadores de integridade das paredes</MoreInfoWalls.Hud.SettingsTip>
   <MoreInfoWalls.Hud.MoveTip>Arraste o botão de integridade das paredes. Clique com o botão direito ou pressione Esc para cancelar.</MoreInfoWalls.Hud.MoveTip>
-  <MoreInfoWalls.Panel.Title>Integridade das paredes</MoreInfoWalls.Panel.Title>
+  <MoreInfoWalls.Panel.Title>Indicadores de integridade das paredes</MoreInfoWalls.Panel.Title>
   <MoreInfoWalls.Panel.Enable>Modo por tecla</MoreInfoWalls.Panel.Enable>
   <MoreInfoWalls.Panel.EnableTip>Mostra os indicadores apenas enquanto a tecla configurada estiver pressionada.</MoreInfoWalls.Panel.EnableTip>
   <MoreInfoWalls.Panel.FairPlay>Exigir linha de visão</MoreInfoWalls.Panel.FairPlay>
   <MoreInfoWalls.Panel.FairPlayTip>Mostra a integridade apenas das seções na tela que seu personagem consegue ver diretamente.</MoreInfoWalls.Panel.FairPlayTip>
   <MoreInfoWalls.Panel.OnlySub>Só dentro do submarino</MoreInfoWalls.Panel.OnlySub>
   <MoreInfoWalls.Panel.OnlySubTip>Oculta as barras de integridade das paredes quando seu personagem está fora de um submarino.</MoreInfoWalls.Panel.OnlySubTip>
-  <MoreInfoWalls.Panel.Hotkey>Segure para ver</MoreInfoWalls.Panel.Hotkey>
-  <MoreInfoWalls.Panel.HotkeyTip>Clique e pressione a nova tecla. Pressione Esc para cancelar.</MoreInfoWalls.Panel.HotkeyTip>
+  <MoreInfoWalls.Panel.Hotkey>Tecla de atalho</MoreInfoWalls.Panel.Hotkey>
+  <MoreInfoWalls.Panel.HotkeyTip>Clique e pressione uma nova tecla. Pressione Esc para cancelar.</MoreInfoWalls.Panel.HotkeyTip>
   <MoreInfoWalls.Panel.PressKey>Pressione uma tecla…</MoreInfoWalls.Panel.PressKey>
   <MoreInfoWalls.Panel.Move>Mover barra</MoreInfoWalls.Panel.Move>
   <MoreInfoWalls.Panel.Reset>Redefinir posição</MoreInfoWalls.Panel.Reset>
