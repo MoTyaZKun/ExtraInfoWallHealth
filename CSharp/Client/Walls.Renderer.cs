@@ -11,6 +11,7 @@ namespace MoreInfoWalls
     internal sealed class WallHealthRenderer
     {
         private const double WallRefreshSeconds = 0.5;
+        private const double VisibilityRefreshSeconds = 0.1;
         private const float DisplayThreshold = 0.9999f;
         private const float ScreenMargin = 60f;
         private static readonly Vector2 BarSize = new Vector2(60f, 20f);
@@ -18,10 +19,15 @@ namespace MoreInfoWalls
         private readonly WallHealthSettings settings;
         private readonly List<Structure> walls = new List<Structure>();
         private readonly List<TrackedRepairBar> repairBars = new List<TrackedRepairBar>();
+        private readonly Dictionary<(Structure Wall, int Section, int Sample), bool> visibility = new();
+        private readonly Predicate<Fixture> outsideOccluder;
 
         private Character repairBarOwner;
         private HUDProgressBar progressBar;
         private Submarine cachedSubmarine;
+        private ISpatialEntity visibilityObserver;
+        private Submarine observerSubmarine;
+        private double nextVisibilityRefresh;
         private int cachedWallCount;
         private double nextRefresh;
         private bool reportedDrawError;
@@ -31,6 +37,7 @@ namespace MoreInfoWalls
         public WallHealthRenderer(WallHealthSettings settings)
         {
             this.settings = settings;
+            outsideOccluder = fixture => fixture.Body.UserData != cachedSubmarine && BlocksSight(fixture);
         }
 
         public void TrackRepairBar(Character character, Structure wall, int section)
@@ -99,7 +106,8 @@ namespace MoreInfoWalls
 
             Submarine submarine = character.Submarine;
             if (submarine == null && settings.OnlyOnSubmarine) { return; }
-            submarine ??= Submarine.MainSub;
+            submarine ??= Submarine.FindClosest(character.WorldPosition, ignoreOutposts: true, teamType: character.TeamID)
+                ?? Submarine.MainSub;
             if (submarine == null) { return; }
 
             try
@@ -116,15 +124,18 @@ namespace MoreInfoWalls
                 var vanillaBars = character.HUDProgressBars;
                 bool fairPlay = settings.FairPlayMode;
                 ISpatialEntity observer = character;
-                Predicate<Fixture> outsideOccluder = null;
+                bool outside = character.Submarine != submarine;
                 if (fairPlay)
                 {
                     var head = character.AnimController?.GetLimb(LimbType.Head);
                     if (head is { IsSevered: false, Removed: false }) { observer = head; }
-                    if (character.Submarine != submarine)
+                    if (Timing.TotalTime >= nextVisibilityRefresh || visibilityObserver != observer ||
+                        observerSubmarine != character.Submarine)
                     {
-                        outsideOccluder = fixture =>
-                            !ReferenceEquals(fixture.Body.UserData, submarine) && BlocksSight(fixture);
+                        visibility.Clear();
+                        visibilityObserver = observer;
+                        observerSubmarine = character.Submarine;
+                        nextVisibilityRefresh = Timing.TotalTime + VisibilityRefreshSeconds;
                     }
                 }
 
@@ -135,15 +146,15 @@ namespace MoreInfoWalls
                         continue;
                     }
 
-                    float maxHealth = wall.MaxHealth;
-                    if (!(maxHealth > 0f)) { continue; }
+                    float damageRange = wall.MaxHealth - wall.Prefab.MinHealth;
+                    if (!(damageRange > 0f)) { continue; }
 
                     for (int index = 0; index < wall.SectionCount; index++)
                     {
                         float damage = wall.SectionDamage(index);
                         if (!(damage > 0f)) { continue; }
 
-                        float health = Math.Clamp(1f - damage / maxHealth, 0f, 1f);
+                        float health = Math.Clamp(1f - damage / damageRange, 0f, 1f);
                         if (health >= DisplayThreshold) { continue; }
 
                         Vector2 section = wall.SectionPosition(index);
@@ -163,7 +174,7 @@ namespace MoreInfoWalls
                             continue;
                         }
 
-                        if (fairPlay && !IsSectionVisible(observer, wall, index, section, camera, viewport, outsideOccluder))
+                        if (fairPlay && !IsSectionVisible(observer, wall, index, section, camera, viewport, outside))
                         {
                             continue;
                         }
@@ -184,13 +195,13 @@ namespace MoreInfoWalls
             }
         }
 
-        private static bool IsSectionVisible(ISpatialEntity observer, Structure wall, int index,
-            Vector2 section, Camera camera, Rectangle viewport, Predicate<Fixture> outsideOccluder)
+        private bool IsSectionVisible(ISpatialEntity observer, Structure wall, int index,
+            Vector2 section, Camera camera, Rectangle viewport, bool outside)
         {
             Vector2 subPosition = wall.Submarine.Position;
             Vector2 subDrawPosition = wall.Submarine.DrawPosition;
 
-            if (Visible(section)) { return true; }
+            if (Visible(section, 0)) { return true; }
 
             Rectangle rect = wall.Rect;
             Rectangle segment = wall.GetSection(index).rect;
@@ -211,12 +222,18 @@ namespace MoreInfoWalls
             // Aim just inside the facing surface so a grazing ray does not have to enter through the previous section.
             Vector2 face = bodyCenter + normal * MathF.Max(0f, thickness * 0.5f - 1f);
             Vector2 sideways = axis * ((horizontal ? segment.Width : segment.Height) * scale * 0.35f);
-            return Visible(face) || Visible(face - sideways) || Visible(face + sideways);
+            return Visible(face, 1) || Visible(face - sideways, 2) || Visible(face + sideways, 3);
 
-            bool Visible(Vector2 point)
+            bool Visible(Vector2 point, int sample)
             {
-                return viewport.Contains(camera.WorldToScreen(point + subDrawPosition)) &&
-                    CanSeePoint(observer, wall, index, point, point + subPosition, outsideOccluder);
+                if (!viewport.Contains(camera.WorldToScreen(point + subDrawPosition))) { return false; }
+                var key = (wall, index, sample);
+                if (!visibility.TryGetValue(key, out bool visible))
+                {
+                    visible = CanSeePoint(observer, wall, index, point, point + subPosition, outside ? outsideOccluder : null);
+                    visibility[key] = visible;
+                }
+                return visible;
             }
         }
 
@@ -244,6 +261,9 @@ namespace MoreInfoWalls
         {
             walls.Clear();
             repairBars.Clear();
+            visibility.Clear();
+            visibilityObserver = null;
+            observerSubmarine = null;
             repairBarOwner = null;
             cachedSubmarine = null;
             nextRefresh = 0;
@@ -260,6 +280,7 @@ namespace MoreInfoWalls
             }
 
             walls.Clear();
+            if (submarine != cachedSubmarine) { visibility.Clear(); }
             foreach (Structure wall in Structure.WallList)
             {
                 if (wall.Submarine == submarine && !wall.Removed && !wall.Indestructible)
