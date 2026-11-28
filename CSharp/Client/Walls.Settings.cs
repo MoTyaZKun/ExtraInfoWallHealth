@@ -10,12 +10,18 @@ namespace MoreInfoWalls
 {
     internal sealed class WallHealthSettings
     {
-        public bool Enabled { get; set; } = true;
+        public bool HotkeyMode { get; private set; }
         public bool BarsVisible { get; set; } = true;
         public bool FairPlayMode { get; set; }
         public bool OnlyOnSubmarine { get; set; }
         public Keys ShowKey { get; set; } = Keys.LeftAlt;
         public Vector2? ToolbarAnchor { get; set; }
+
+        public void SetHotkeyMode(bool enabled)
+        {
+            if (HotkeyMode && !enabled) { BarsVisible = true; }
+            HotkeyMode = enabled;
+        }
 
         public static WallHealthSettings Load()
         {
@@ -31,8 +37,11 @@ namespace MoreInfoWalls
                     throw new FormatException("Expected a MoreInfoWalls settings element.");
                 }
 
-                settings.Enabled = ReadBool(root, "modenabled", settings.Enabled);
-                settings.BarsVisible = ReadBool(root, "barsvisible", settings.BarsVisible);
+                bool legacyEnabled = ReadBool(root, "modenabled", true);
+                bool hasHotkeyMode = bool.TryParse((string)root.Attribute("hotkeymode"), out bool hotkeyMode);
+                settings.BarsVisible = (hasHotkeyMode || legacyEnabled) &&
+                    ReadBool(root, "barsvisible", settings.BarsVisible);
+                settings.HotkeyMode = hasHotkeyMode ? hotkeyMode : legacyEnabled && !settings.BarsVisible;
                 settings.FairPlayMode = ReadBool(root, "fairplaymode", settings.FairPlayMode);
                 settings.OnlyOnSubmarine = ReadBool(root, "onlyonsubmarine", settings.OnlyOnSubmarine);
                 if (Enum.TryParse((string)root.Attribute("hotkeytoshow"), true, out Keys key) && IsBindable(key))
@@ -67,7 +76,7 @@ namespace MoreInfoWalls
                 var root = new XElement("MoreInfoWalls",
                     new XAttribute("anchorx", ToolbarAnchor?.X ?? -1f),
                     new XAttribute("anchory", ToolbarAnchor?.Y ?? -1f),
-                    new XAttribute("modenabled", Enabled),
+                    new XAttribute("hotkeymode", HotkeyMode),
                     new XAttribute("barsvisible", BarsVisible),
                     new XAttribute("fairplaymode", FairPlayMode),
                     new XAttribute("onlyonsubmarine", OnlyOnSubmarine),

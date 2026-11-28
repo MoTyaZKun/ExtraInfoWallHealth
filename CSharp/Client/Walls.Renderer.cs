@@ -12,6 +12,7 @@ namespace MoreInfoWalls
     {
         private const double WallRefreshSeconds = 0.5;
         private const double VisibilityRefreshSeconds = 0.1;
+        private const double InsideConfirmationSeconds = 0.15;
         private const float DisplayThreshold = 0.9999f;
         private const float ScreenMargin = 60f;
         private static readonly Vector2 BarSize = new Vector2(60f, 20f);
@@ -25,6 +26,9 @@ namespace MoreInfoWalls
         private Character repairBarOwner;
         private HUDProgressBar progressBar;
         private Submarine cachedSubmarine;
+        private Character insideCharacter;
+        private Submarine insideSubmarine;
+        private double showInsideAfter;
         private ISpatialEntity visibilityObserver;
         private Submarine observerSubmarine;
         private double nextVisibilityRefresh;
@@ -42,7 +46,7 @@ namespace MoreInfoWalls
 
         public void TrackRepairBar(Character character, Structure wall, int section)
         {
-            if (!settings.Enabled || character == null || character != Character.Controlled || wall?.Submarine == null)
+            if (character == null || character != Character.Controlled || wall?.Submarine == null)
             {
                 return;
             }
@@ -69,7 +73,7 @@ namespace MoreInfoWalls
         public void UpdateRepairBarPositions(Character character)
         {
             if (repairBars.Count == 0) { return; }
-            if (!settings.Enabled || character != Character.Controlled || repairBarOwner != character)
+            if (character != Character.Controlled || repairBarOwner != character)
             {
                 repairBars.Clear();
                 repairBarOwner = null;
@@ -105,7 +109,7 @@ namespace MoreInfoWalls
             }
 
             Submarine submarine = character.Submarine;
-            if (submarine == null && settings.OnlyOnSubmarine) { return; }
+            if (!CanDrawAtCharacterPosition(character, submarine)) { return; }
             submarine ??= Submarine.FindClosest(character.WorldPosition, ignoreOutposts: true, teamType: character.TeamID)
                 ?? Submarine.MainSub;
             if (submarine == null) { return; }
@@ -257,9 +261,38 @@ namespace MoreInfoWalls
 
         private static bool BlocksSight(Fixture fixture) => fixture.Body.UserData is not Structure { CastShadow: false };
 
+        private bool CanDrawAtCharacterPosition(Character character, Submarine submarine)
+        {
+            if (!settings.OnlyOnSubmarine)
+            {
+                insideCharacter = null;
+                insideSubmarine = null;
+                return true;
+            }
+
+            // The physics attachment can outlast the character's presence in a room near an exit.
+            if (submarine == null || Hull.FindHull(character.WorldPosition, character.CurrentHull)?.Submarine != submarine)
+            {
+                insideCharacter = null;
+                insideSubmarine = null;
+                return false;
+            }
+
+            double now = Timing.TotalTime;
+            if (insideCharacter != character || insideSubmarine != submarine)
+            {
+                insideCharacter = character;
+                insideSubmarine = submarine;
+                showInsideAfter = now + InsideConfirmationSeconds;
+            }
+            return now >= showInsideAfter;
+        }
+
         public void Reset()
         {
             walls.Clear();
+            insideCharacter = null;
+            insideSubmarine = null;
             repairBars.Clear();
             visibility.Clear();
             visibilityObserver = null;

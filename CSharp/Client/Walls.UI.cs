@@ -19,17 +19,17 @@ namespace MoreInfoWalls
         private const float ToolbarButtonOpacity = 0.72f;
         private const float PanelButtonOpacity = 0.9f;
 
-        private static readonly Color ToolbarSurface = new Color(19, 29, 37, 130);
-        private static readonly Color PanelSurface = new Color(19, 29, 37, 194);
-        private static readonly Color RowColor = new Color(30, 45, 54, 112);
-        private static readonly Color Border = new Color(72, 98, 111);
-        private static readonly Color Ink = new Color(231, 239, 239);
-        private static readonly Color MutedInk = new Color(164, 181, 187);
-        private static readonly Color Accent = new Color(124, 228, 202);
-        private static readonly Color Highlight = new Color(255, 208, 122);
+        private static readonly Color ToolbarSurface = new Color(12, 18, 16, 242);
+        private static readonly Color PanelSurface = new Color(1, 2, 1, 242);
+        private static readonly Color RowColor = new Color(31, 43, 35, 144);
+        private static readonly Color Border = new Color(54, 72, 60);
+        private static readonly Color Ink = new Color(228, 215, 169);
+        private static readonly Color MutedInk = new Color(154, 167, 152);
+        private static readonly Color Accent = new Color(171, 192, 161);
+        private static readonly Color Highlight = new Color(238, 205, 135);
 
         private enum MoveMode { Off, Ready, Dragging }
-        private enum ToolbarState { Enabled, Hidden, Disabled, Hotkey, Move }
+        private enum ToolbarState { Enabled, Hidden, HotkeyReady, Hotkey, Move }
 
         private readonly WallHealthSettings settings;
         private readonly bool repairModEnabled;
@@ -57,7 +57,7 @@ namespace MoreInfoWalls
         }
 
         public bool ShouldDrawBars =>
-            settings.Enabled && CanUseHud && (settings.BarsVisible || IsShowKeyHeld);
+            CanUseHud && (settings.HotkeyMode ? IsShowKeyHeld : settings.BarsVisible);
 
         private static bool CanUseHud => !GUI.DisableHUD && !GUI.InputBlockingMenuOpen;
         private GUIFont BodyFont => compactFont ?? GUIStyle.SmallFont;
@@ -189,7 +189,7 @@ namespace MoreInfoWalls
             wallsButton.OnButtonDown = () => wallsButtonPressed = moveMode == MoveMode.Off;
             wallsButton.OnClicked = (_, _) =>
             {
-                if (!wallsButtonPressed || !settings.Enabled || moveMode != MoveMode.Off) { return false; }
+                if (!wallsButtonPressed || moveMode != MoveMode.Off || settings.HotkeyMode) { return false; }
                 wallsButtonPressed = false;
                 settings.BarsVisible = !settings.BarsVisible;
                 settings.Save();
@@ -214,22 +214,25 @@ namespace MoreInfoWalls
         {
             ToolbarState state = ToolbarState.Hidden;
             if (moveMode != MoveMode.Off) { state = ToolbarState.Move; }
-            else if (!settings.Enabled) { state = ToolbarState.Disabled; }
+            else if (settings.HotkeyMode) { state = IsShowKeyHeld ? ToolbarState.Hotkey : ToolbarState.HotkeyReady; }
             else if (settings.BarsVisible) { state = ToolbarState.Enabled; }
-            else if (IsShowKeyHeld) { state = ToolbarState.Hotkey; }
 
             if (state == toolbarState) { return; }
 
             toolbarState = state;
-            wallsButton.Text = Text("Hud." + state);
-            wallsButton.ToolTip = state == ToolbarState.Move ? Text("Hud.MoveTip") : Text("Hud.ToggleTip");
+            wallsButton.Text = state == ToolbarState.HotkeyReady ? Text("Panel.Enable") : Text("Hud." + state);
+            wallsButton.ToolTip = state switch
+            {
+                ToolbarState.Move => Text("Hud.MoveTip"),
+                ToolbarState.HotkeyReady or ToolbarState.Hotkey => Text("Panel.EnableTip"),
+                _ => Text("Hud.ToggleTip")
+            };
             wallsButton.TextColor = state switch
             {
                 ToolbarState.Enabled => Accent,
                 ToolbarState.Hotkey or ToolbarState.Move => Highlight,
                 _ => MutedInk
             };
-            wallsButton.Enabled = state != ToolbarState.Disabled;
         }
 
         private void OpenPanel()
@@ -247,7 +250,7 @@ namespace MoreInfoWalls
             close.ToolTip = TextManager.Get("Close");
             close.OnClicked = (_, _) => { ClosePanel(); return true; };
 
-            AddToggle(30, "Panel.Enable", settings.Enabled, value => settings.Enabled = value);
+            AddToggle(30, "Panel.Enable", settings.HotkeyMode, settings.SetHotkeyMode);
             AddToggle(58, "Panel.FairPlay", settings.FairPlayMode, value => settings.FairPlayMode = value);
             AddToggle(86, "Panel.OnlySub", settings.OnlyOnSubmarine, value => settings.OnlyOnSubmarine = value);
 

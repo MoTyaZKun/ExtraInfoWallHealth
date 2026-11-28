@@ -5,13 +5,13 @@
   <MoreInfoWalls.Hud.Disabled>Mod disabled</MoreInfoWalls.Hud.Disabled>
   <MoreInfoWalls.Hud.Hotkey>Temporary</MoreInfoWalls.Hud.Hotkey>
   <MoreInfoWalls.Hud.Move>Drag to move</MoreInfoWalls.Hud.Move>
-  <MoreInfoWalls.Hud.ToggleTip>Toggle wall health bars. Hold the configured key to show them temporarily.</MoreInfoWalls.Hud.ToggleTip>
+  <MoreInfoWalls.Hud.ToggleTip>Toggle wall health bars.</MoreInfoWalls.Hud.ToggleTip>
   <MoreInfoWalls.Hud.SettingsTip>Wall health settings</MoreInfoWalls.Hud.SettingsTip>
   <MoreInfoWalls.Hud.MoveTip>Drag the wall health button. Right-click or press Esc to cancel.</MoreInfoWalls.Hud.MoveTip>
   <MoreInfoWalls.Panel.Title>Wall health</MoreInfoWalls.Panel.Title>
-  <MoreInfoWalls.Panel.Enable>Enable wall mod</MoreInfoWalls.Panel.Enable>
-  <MoreInfoWalls.Panel.EnableTip>Enable wall health bars and the hotkey.</MoreInfoWalls.Panel.EnableTip>
-  <MoreInfoWalls.Panel.FairPlay>Fair play mode</MoreInfoWalls.Panel.FairPlay>
+  <MoreInfoWalls.Panel.Enable>Hotkey mode</MoreInfoWalls.Panel.Enable>
+  <MoreInfoWalls.Panel.EnableTip>Show indicators only while the assigned key is held.</MoreInfoWalls.Panel.EnableTip>
+  <MoreInfoWalls.Panel.FairPlay>Require line of sight</MoreInfoWalls.Panel.FairPlay>
   <MoreInfoWalls.Panel.FairPlayTip>Show wall health only for sections on screen that your character can see directly.</MoreInfoWalls.Panel.FairPlayTip>
   <MoreInfoWalls.Panel.OnlySub>Only while on a submarine</MoreInfoWalls.Panel.OnlySub>
   <MoreInfoWalls.Panel.OnlySubTip>Hide the wall health overlay when your character is outside a submarine.</MoreInfoWalls.Panel.OnlySubTip>

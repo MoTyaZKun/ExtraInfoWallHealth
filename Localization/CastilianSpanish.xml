@@ -5,13 +5,13 @@
   <MoreInfoWalls.Hud.Disabled>Mod desactivado</MoreInfoWalls.Hud.Disabled>
   <MoreInfoWalls.Hud.Hotkey>Temporal</MoreInfoWalls.Hud.Hotkey>
   <MoreInfoWalls.Hud.Move>Arrastra para mover</MoreInfoWalls.Hud.Move>
-  <MoreInfoWalls.Hud.ToggleTip>Muestra u oculta las barras de integridad de las paredes. Mantén pulsada la tecla asignada para mostrarlas temporalmente.</MoreInfoWalls.Hud.ToggleTip>
+  <MoreInfoWalls.Hud.ToggleTip>Muestra u oculta las barras de integridad de las paredes.</MoreInfoWalls.Hud.ToggleTip>
   <MoreInfoWalls.Hud.SettingsTip>Ajustes de integridad de las paredes</MoreInfoWalls.Hud.SettingsTip>
   <MoreInfoWalls.Hud.MoveTip>Arrastra el botón de integridad de las paredes. Haz clic con el botón derecho o pulsa Esc para cancelar.</MoreInfoWalls.Hud.MoveTip>
   <MoreInfoWalls.Panel.Title>Integridad de las paredes</MoreInfoWalls.Panel.Title>
-  <MoreInfoWalls.Panel.Enable>Activar el mod</MoreInfoWalls.Panel.Enable>
-  <MoreInfoWalls.Panel.EnableTip>Activa las barras de integridad de las paredes y la tecla de acceso rápido.</MoreInfoWalls.Panel.EnableTip>
-  <MoreInfoWalls.Panel.FairPlay>Modo de juego limpio</MoreInfoWalls.Panel.FairPlay>
+  <MoreInfoWalls.Panel.Enable>Modo por tecla</MoreInfoWalls.Panel.Enable>
+  <MoreInfoWalls.Panel.EnableTip>Muestra los indicadores solo mientras mantienes pulsada la tecla asignada.</MoreInfoWalls.Panel.EnableTip>
+  <MoreInfoWalls.Panel.FairPlay>Requerir línea de visión</MoreInfoWalls.Panel.FairPlay>
   <MoreInfoWalls.Panel.FairPlayTip>Muestra la integridad solo de las secciones en pantalla que tu personaje puede ver directamente.</MoreInfoWalls.Panel.FairPlayTip>
   <MoreInfoWalls.Panel.OnlySub>Solo dentro de un submarino</MoreInfoWalls.Panel.OnlySub>
   <MoreInfoWalls.Panel.OnlySubTip>Oculta las barras de integridad de las paredes cuando tu personaje está fuera de un submarino.</MoreInfoWalls.Panel.OnlySubTip>

@@ -5,13 +5,13 @@
   <MoreInfoWalls.Hud.Disabled>Мод выключен</MoreInfoWalls.Hud.Disabled>
   <MoreInfoWalls.Hud.Hotkey>Временно</MoreInfoWalls.Hud.Hotkey>
   <MoreInfoWalls.Hud.Move>Перетащите</MoreInfoWalls.Hud.Move>
-  <MoreInfoWalls.Hud.ToggleTip>Переключить полоски прочности стен. Удерживайте назначенную клавишу, чтобы показать их временно.</MoreInfoWalls.Hud.ToggleTip>
+  <MoreInfoWalls.Hud.ToggleTip>Переключить полоски прочности стен.</MoreInfoWalls.Hud.ToggleTip>
   <MoreInfoWalls.Hud.SettingsTip>Настройки прочности стен</MoreInfoWalls.Hud.SettingsTip>
   <MoreInfoWalls.Hud.MoveTip>Перетащите кнопку прочности стен. Для отмены нажмите Esc или правую кнопку мыши.</MoreInfoWalls.Hud.MoveTip>
-  <MoreInfoWalls.Panel.Title>Прочность стен</MoreInfoWalls.Panel.Title>
-  <MoreInfoWalls.Panel.Enable>Включить мод</MoreInfoWalls.Panel.Enable>
-  <MoreInfoWalls.Panel.EnableTip>Включить полоски прочности стен и горячую клавишу.</MoreInfoWalls.Panel.EnableTip>
-  <MoreInfoWalls.Panel.FairPlay>Честный режим</MoreInfoWalls.Panel.FairPlay>
+  <MoreInfoWalls.Panel.Title>Метки прочности стен</MoreInfoWalls.Panel.Title>
+  <MoreInfoWalls.Panel.Enable>Режим по клавише</MoreInfoWalls.Panel.Enable>
+  <MoreInfoWalls.Panel.EnableTip>Показывать индикаторы только при удержании назначенной клавиши.</MoreInfoWalls.Panel.EnableTip>
+  <MoreInfoWalls.Panel.FairPlay>В прямой видимости</MoreInfoWalls.Panel.FairPlay>
   <MoreInfoWalls.Panel.FairPlayTip>Показывать прочность только тех секций на экране, которые персонаж видит напрямую.</MoreInfoWalls.Panel.FairPlayTip>
   <MoreInfoWalls.Panel.OnlySub>Только на подлодке</MoreInfoWalls.Panel.OnlySub>
   <MoreInfoWalls.Panel.OnlySubTip>Скрывать полоски прочности стен, когда персонаж находится вне подлодки.</MoreInfoWalls.Panel.OnlySubTip>

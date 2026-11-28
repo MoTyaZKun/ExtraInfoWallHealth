@@ -4,8 +4,8 @@
 
 Mod del lado del cliente para Barotrauma que muestra en el HUD la durabilidad de las secciones dañadas de las paredes del submarino.
 
-- Los indicadores se muestran de forma predeterminada. Si los ocultas, mantén presionada la tecla Alt izquierda para mostrarlos temporalmente. Puedes cambiar la tecla en la configuración del mod.
-- El modo de juego limpio muestra indicadores únicamente para las secciones que tu personaje puede ver directamente.
+- Usa el botón del HUD para mostrar u ocultar las barras. En el modo por tecla, solo aparecen mientras mantienes presionada la tecla asignada (Alt izquierdo de forma predeterminada). Al desactivar este modo, se restablece la visualización permanente.
+- La opción «Requerir línea de visión» limita los indicadores a las secciones que tu personaje puede ver directamente.
 - Puedes mover la barra de herramientas y configurar los indicadores para que se oculten cuando tu personaje esté fuera de un submarino.
 
 ## Instalación

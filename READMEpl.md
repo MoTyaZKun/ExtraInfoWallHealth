@@ -4,8 +4,8 @@
 
 Mod kliencki do Barotraumy, który wyświetla na HUD-zie wytrzymałość uszkodzonych sekcji ścian okrętu podwodnego.
 
-- Wskaźniki są domyślnie widoczne. Jeśli je ukryjesz, przytrzymaj lewy Alt, aby wyświetlić je na chwilę. Klawisz możesz zmienić w ustawieniach moda.
-- Tryb fair play pokazuje wskaźniki tylko dla sekcji, które postać widzi bezpośrednio.
+- Przycisk na HUD-zie włącza i wyłącza paski. W trybie klawisza skrótu widać je tylko podczas przytrzymywania przypisanego klawisza (domyślnie lewy Alt). Wyłączenie tego trybu przywraca stałe wyświetlanie.
+- Opcja „Wymagaj widoczności” ogranicza wskaźniki do sekcji, które postać widzi bezpośrednio.
 - Pasek narzędzi można przesuwać. Możesz też ukrywać wskaźniki, gdy postać znajduje się poza okrętem podwodnym.
 
 ## Instalacja

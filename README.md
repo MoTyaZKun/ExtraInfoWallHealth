@@ -4,8 +4,8 @@
 
 A client-side Barotrauma mod that displays the durability of damaged submarine wall sections on the HUD.
 
-- The indicators are visible by default. If you hide them, hold Left Alt to show them temporarily. You can change the key in the mod's settings.
-- Fair Play mode displays indicators only for sections your character can see directly.
+- Use the HUD button to toggle the bars. In Hotkey mode, they appear only while you hold the assigned key (Left Alt by default). Turning off Hotkey mode restores persistent display.
+- Require line of sight limits indicators to sections your character can see directly.
 - You can move the toolbar and choose to hide the indicators while your character is outside a submarine.
 
 ## Installation
