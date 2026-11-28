@@ -14,6 +14,9 @@ namespace MoreInfoWalls
         private const double VisibilityRefreshSeconds = 0.1;
         private const double InsideConfirmationSeconds = 0.15;
         private const float DisplayThreshold = 0.9999f;
+        private const float FadeStartDistance = 400f;
+        private const float FadeEndDistance = 800f;
+        private const float BarOpacity = 0.35f;
         private const float ScreenMargin = 60f;
         private static readonly Vector2 BarSize = new Vector2(60f, 20f);
 
@@ -119,12 +122,12 @@ namespace MoreInfoWalls
                 RefreshWalls(submarine);
                 progressBar ??= new HUDProgressBar(Vector2.Zero, null, GUIStyle.Red, GUIStyle.Green, textTag: "")
                 {
-                    Size = BarSize,
-                    FadeTimer = 0.35f
+                    Size = BarSize
                 };
 
                 var viewport = new Rectangle(0, 0, GameMain.GraphicsWidth, GameMain.GraphicsHeight);
                 Vector2 submarineDrawPosition = submarine.DrawPosition;
+                Vector2 characterPositionInSubmarine = character.WorldPosition - submarine.Position;
                 var vanillaBars = character.HUDProgressBars;
                 bool fairPlay = settings.FairPlayMode;
                 ISpatialEntity observer = character;
@@ -170,6 +173,9 @@ namespace MoreInfoWalls
                             continue;
                         }
 
+                        float opacity = GetBarOpacity(Vector2.Distance(characterPositionInSubmarine, section));
+                        if (opacity <= 0f) { continue; }
+
                         // RepairTool uses this key for the game's own bar for a wall section.
                         if (vanillaBars.Count > 0 &&
                             vanillaBars.TryGetValue(GetRepairBarKey(wall, index), out HUDProgressBar nativeBar) &&
@@ -185,6 +191,7 @@ namespace MoreInfoWalls
 
                         progressBar.WorldPosition = position;
                         progressBar.Progress = health;
+                        progressBar.FadeTimer = opacity;
                         progressBar.Draw(spriteBatch, camera);
                     }
                 }
@@ -198,6 +205,9 @@ namespace MoreInfoWalls
                 }
             }
         }
+
+        private static float GetBarOpacity(float distance) =>
+            BarOpacity * Math.Clamp((FadeEndDistance - distance) / (FadeEndDistance - FadeStartDistance), 0f, 1f);
 
         private bool IsSectionVisible(ISpatialEntity observer, Structure wall, int index,
             Vector2 section, Camera camera, Rectangle viewport, bool outside)
