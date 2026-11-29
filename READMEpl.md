@@ -1,6 +1,8 @@
-# More Info Walls
+# Extra Info: Wall Health
 
 [English](README.md) · [Русский](READMEru.md) · [简体中文](READMEzh-CN.md) · [Español (España)](READMEes-ES.md) · [Español (Latinoamérica)](READMEes-419.md) · [Português (Brasil)](READMEpt-BR.md) · **Polski**
+
+Poprzednia nazwa to **More Info Walls**.
 
 Mod kliencki do Barotraumy, który wyświetla na HUD-zie wytrzymałość uszkodzonych sekcji ścian okrętu podwodnego.
 
@@ -14,4 +16,4 @@ Mod kliencki do Barotraumy, który wyświetla na HUD-zie wytrzymałość uszkodz
 2. Zasubskrybuj mod w Warsztacie Steam lub skopiuj `CSharp`, `Localization`, `filelist.xml` i `ModConfig.xml` z tego repozytorium do `Barotrauma/LocalMods/More Info Walls`.
 3. Włącz More Info Walls na liście modów w grze.
 
-[More Info Walls w Warsztacie Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3750211352)
+[Warsztat Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3750211352)

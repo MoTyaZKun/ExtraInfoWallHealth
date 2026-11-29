@@ -1,6 +1,8 @@
-# More Info Walls
+# Extra Info: Wall Health
 
 [English](README.md) · [Русский](READMEru.md) · **简体中文** · [Español (España)](READMEes-ES.md) · [Español (Latinoamérica)](READMEes-419.md) · [Português (Brasil)](READMEpt-BR.md) · [Polski](READMEpl.md)
+
+原名 **More Info Walls**。
 
 这是一个 Barotrauma 客户端模组，可在游戏 HUD 上显示潜艇受损墙体区段的耐久度。
 
@@ -14,4 +16,4 @@
 2. 在 Steam 创意工坊订阅模组，或将此仓库中的 `CSharp`、`Localization`、`filelist.xml` 和 `ModConfig.xml` 复制到 `Barotrauma/LocalMods/More Info Walls`。
 3. 在游戏的模组列表中启用 More Info Walls。
 
-[Steam 创意工坊上的 More Info Walls](https://steamcommunity.com/sharedfiles/filedetails/?id=3750211352)
+[Steam 创意工坊](https://steamcommunity.com/sharedfiles/filedetails/?id=3750211352)

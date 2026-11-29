@@ -1,6 +1,8 @@
-# More Info Walls
+# Extra Info: Wall Health
 
 [English](README.md) · [Русский](READMEru.md) · [简体中文](READMEzh-CN.md) · [Español (España)](READMEes-ES.md) · **Español (Latinoamérica)** · [Português (Brasil)](READMEpt-BR.md) · [Polski](READMEpl.md)
+
+Anteriormente conocido como **More Info Walls**.
 
 Mod del lado del cliente para Barotrauma que muestra en el HUD la durabilidad de las secciones dañadas de las paredes del submarino.
 
@@ -14,4 +16,4 @@ Mod del lado del cliente para Barotrauma que muestra en el HUD la durabilidad de
 2. Suscríbete al mod en Steam Workshop o copia `CSharp`, `Localization`, `filelist.xml` y `ModConfig.xml` de este repositorio a `Barotrauma/LocalMods/More Info Walls`.
 3. Habilita More Info Walls en la lista de mods del juego.
 
-[More Info Walls en Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3750211352)
+[Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3750211352)
