@@ -14,6 +14,6 @@ A client-side Barotrauma mod that displays the durability of damaged submarine w
 
 1. Install [LuaCsForBarotrauma](https://steamcommunity.com/sharedfiles/filedetails/?id=2559634234) and enable `Are C# mods allowed` in its settings.
 2. Subscribe to the mod on the Steam Workshop, or copy `CSharp`, `Localization`, `filelist.xml`, and `ModConfig.xml` from this repository into `Barotrauma/LocalMods/More Info Walls`.
-3. Enable More Info Walls in the game's mod list.
+3. Enable Extra Info: Wall Health in the game's mod list.
 
 [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3750211352)

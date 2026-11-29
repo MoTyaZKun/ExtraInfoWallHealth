@@ -53,7 +53,8 @@ namespace MoreInfoWalls
         public WallHealthUI(WallHealthSettings settings)
         {
             this.settings = settings;
-            repairModEnabled = ContentPackageManager.EnabledPackages.Regular.Any(package => package.Name == "More Info Repair");
+            repairModEnabled = ContentPackageManager.EnabledPackages.Regular.Any(package =>
+                package.Name is "More Info Repair" or "Extra Info: Repair Markers");
         }
 
         public bool ShouldDrawBars =>

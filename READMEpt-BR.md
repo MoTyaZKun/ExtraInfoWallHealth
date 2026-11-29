@@ -14,6 +14,6 @@ Mod para Barotrauma que roda no cliente e exibe no HUD a durabilidade das seçõ
 
 1. Instale o [LuaCsForBarotrauma](https://steamcommunity.com/sharedfiles/filedetails/?id=2559634234) e ative a opção `Are C# mods allowed` nas configurações.
 2. Inscreva-se no mod na Oficina Steam ou copie `CSharp`, `Localization`, `filelist.xml` e `ModConfig.xml` deste repositório para `Barotrauma/LocalMods/More Info Walls`.
-3. Ative o More Info Walls na lista de mods do jogo.
+3. Ative o Extra Info: Wall Health na lista de mods do jogo.
 
 [Oficina Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3750211352)
