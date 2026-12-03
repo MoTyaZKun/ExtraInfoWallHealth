@@ -1,0 +1,21 @@
+name: Validate mod package
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  package:
+    name: Validate XML and package contents
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the mod
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Validate the package
+        shell: pwsh
+        run: ./tools/Test-ModPackage.ps1

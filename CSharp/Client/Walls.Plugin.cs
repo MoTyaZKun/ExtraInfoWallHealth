@@ -2,6 +2,7 @@ using System;
 using Barotrauma;
 using Barotrauma.Items.Components;
 using Barotrauma.LuaCs;
+using Barotrauma.LuaCs.Data;
 using HarmonyLib;
 using Microsoft.Xna.Framework.Graphics;
 
@@ -15,6 +16,9 @@ namespace MoreInfoWalls
         private WallHealthUI ui;
         private WallHealthRenderer renderer;
 
+        public IConfigService ConfigService { get; set; }
+        public IPluginManagementService PluginService { get; set; }
+
         public void PreInitPatching() { }
 
         public void Initialize() { }
@@ -24,7 +28,13 @@ namespace MoreInfoWalls
             if (active != null) { return; }
 
             WallHealthSettings settings = WallHealthSettings.Load();
-            ui = new WallHealthUI(settings);
+            ISettingBase<string> hudButtonStyle = null;
+            if (ConfigService != null && PluginService != null &&
+                PluginService.TryGetPackageForPlugin<WallHealthPlugin>(out ContentPackage package))
+            {
+                ConfigService.TryGetConfig(package, "HudButtonStyle", out hudButtonStyle);
+            }
+            ui = new WallHealthUI(settings, hudButtonStyle);
             renderer = new WallHealthRenderer(settings);
             harmony = new Harmony("moreinfowalls.wallhealth");
 

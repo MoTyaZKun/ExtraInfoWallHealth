@@ -20,4 +20,9 @@
   <MoreInfoWalls.Panel.PressKey>Pressione uma tecla…</MoreInfoWalls.Panel.PressKey>
   <MoreInfoWalls.Panel.Move>Mover barra</MoreInfoWalls.Panel.Move>
   <MoreInfoWalls.Panel.Reset>Redefinir posição</MoreInfoWalls.Panel.Reset>
+  <Extra_x0020_Info_x0020_Wall_x0020_Health.HudButtonStyle.DisplayName>Estilo do botão do HUD</Extra_x0020_Info_x0020_Wall_x0020_Health.HudButtonStyle.DisplayName>
+  <Extra_x0020_Info_x0020_Wall_x0020_Health.HudButtonStyle.New.DisplayName>Novo</Extra_x0020_Info_x0020_Wall_x0020_Health.HudButtonStyle.New.DisplayName>
+  <Extra_x0020_Info_x0020_Wall_x0020_Health.HudButtonStyle.Legacy.DisplayName>Antigo (0.5.1)</Extra_x0020_Info_x0020_Wall_x0020_Health.HudButtonStyle.Legacy.DisplayName>
+  <MoreInfoWalls.Legacy.Enabled>Paredes: Sim</MoreInfoWalls.Legacy.Enabled>
+  <MoreInfoWalls.Legacy.Hidden>Paredes: Não</MoreInfoWalls.Legacy.Hidden>
 </infotexts>

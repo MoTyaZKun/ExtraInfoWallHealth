@@ -20,4 +20,9 @@
   <MoreInfoWalls.Panel.PressKey>Naciśnij klawisz…</MoreInfoWalls.Panel.PressKey>
   <MoreInfoWalls.Panel.Move>Przesuń pasek</MoreInfoWalls.Panel.Move>
   <MoreInfoWalls.Panel.Reset>Przywróć pozycję</MoreInfoWalls.Panel.Reset>
+  <Extra_x0020_Info_x0020_Wall_x0020_Health.HudButtonStyle.DisplayName>Styl przycisku HUD</Extra_x0020_Info_x0020_Wall_x0020_Health.HudButtonStyle.DisplayName>
+  <Extra_x0020_Info_x0020_Wall_x0020_Health.HudButtonStyle.New.DisplayName>Nowy</Extra_x0020_Info_x0020_Wall_x0020_Health.HudButtonStyle.New.DisplayName>
+  <Extra_x0020_Info_x0020_Wall_x0020_Health.HudButtonStyle.Legacy.DisplayName>Stary (0.5.1)</Extra_x0020_Info_x0020_Wall_x0020_Health.HudButtonStyle.Legacy.DisplayName>
+  <MoreInfoWalls.Legacy.Enabled>Ściany: wł.</MoreInfoWalls.Legacy.Enabled>
+  <MoreInfoWalls.Legacy.Hidden>Ściany: wył.</MoreInfoWalls.Legacy.Hidden>
 </infotexts>

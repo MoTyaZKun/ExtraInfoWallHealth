@@ -13,7 +13,7 @@
 ## Установка
 
 1. Установите [LuaCsForBarotrauma](https://steamcommunity.com/sharedfiles/filedetails/?id=2559634234) и включите в его настройках параметр `Are C# mods allowed`.
-2. Подпишитесь на мод в Мастерской Steam или скопируйте `CSharp`, `Localization`, `filelist.xml` и `ModConfig.xml` из этого репозитория в `Barotrauma/LocalMods/More Info Walls`.
+2. Подпишитесь на мод в Мастерской Steam или скопируйте `CSharp`, `Config`, `Localization`, `filelist.xml` и `ModConfig.xml` из этого репозитория в `Barotrauma/LocalMods/More Info Walls`.
 3. Включите Extra Info: Wall Health в списке модов игры.
 
 [Мастерская Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3750211352)

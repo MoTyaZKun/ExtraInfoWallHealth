@@ -13,7 +13,7 @@ Mod de cliente para Barotrauma que muestra en el HUD la resistencia de las secci
 ## Instalación
 
 1. Instala [LuaCsForBarotrauma](https://steamcommunity.com/sharedfiles/filedetails/?id=2559634234) y activa la opción `Are C# mods allowed` en sus ajustes.
-2. Suscríbete al mod en Steam Workshop o copia `CSharp`, `Localization`, `filelist.xml` y `ModConfig.xml` de este repositorio en `Barotrauma/LocalMods/More Info Walls`.
+2. Suscríbete al mod en Steam Workshop o copia `CSharp`, `Config`, `Localization`, `filelist.xml` y `ModConfig.xml` de este repositorio en `Barotrauma/LocalMods/More Info Walls`.
 3. Activa Extra Info: Wall Health en la lista de mods del juego.
 
 [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3750211352)

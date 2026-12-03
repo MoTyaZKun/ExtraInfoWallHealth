@@ -13,7 +13,7 @@
 ## 安装
 
 1. 安装 [LuaCsForBarotrauma](https://steamcommunity.com/sharedfiles/filedetails/?id=2559634234)，并在其设置中启用 `Are C# mods allowed`。
-2. 在 Steam 创意工坊订阅模组，或将此仓库中的 `CSharp`、`Localization`、`filelist.xml` 和 `ModConfig.xml` 复制到 `Barotrauma/LocalMods/More Info Walls`。
+2. 在 Steam 创意工坊订阅模组，或将此仓库中的 `CSharp`、`Config`、`Localization`、`filelist.xml` 和 `ModConfig.xml` 复制到 `Barotrauma/LocalMods/More Info Walls`。
 3. 在游戏的模组列表中启用 Extra Info: Wall Health。
 
 [Steam 创意工坊](https://steamcommunity.com/sharedfiles/filedetails/?id=3750211352)

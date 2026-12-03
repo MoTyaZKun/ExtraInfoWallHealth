@@ -20,4 +20,9 @@
   <MoreInfoWalls.Panel.PressKey>请按一个键…</MoreInfoWalls.Panel.PressKey>
   <MoreInfoWalls.Panel.Move>移动工具栏</MoreInfoWalls.Panel.Move>
   <MoreInfoWalls.Panel.Reset>重置位置</MoreInfoWalls.Panel.Reset>
+  <Extra_x0020_Info_x0020_Wall_x0020_Health.HudButtonStyle.DisplayName>HUD 按钮样式</Extra_x0020_Info_x0020_Wall_x0020_Health.HudButtonStyle.DisplayName>
+  <Extra_x0020_Info_x0020_Wall_x0020_Health.HudButtonStyle.New.DisplayName>新版</Extra_x0020_Info_x0020_Wall_x0020_Health.HudButtonStyle.New.DisplayName>
+  <Extra_x0020_Info_x0020_Wall_x0020_Health.HudButtonStyle.Legacy.DisplayName>旧版 (0.5.1)</Extra_x0020_Info_x0020_Wall_x0020_Health.HudButtonStyle.Legacy.DisplayName>
+  <MoreInfoWalls.Legacy.Enabled>墙体: 开启</MoreInfoWalls.Legacy.Enabled>
+  <MoreInfoWalls.Legacy.Hidden>墙体: 关闭</MoreInfoWalls.Legacy.Hidden>
 </infotexts>

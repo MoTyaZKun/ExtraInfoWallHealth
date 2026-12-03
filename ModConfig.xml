@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <ModConfig>
-  <Assembly Name="MoreInfoWallsClient" FriendlyName="Extra Info: Wall Health"
+  <Config File="%ModDir%/Config/VisualStyles.xml" Target="Client" />
+  <Assembly Name="MoreInfoWallsClient" FriendlyName="Extra Info Wall Health"
             Folder="%ModDir%/CSharp/Client" Target="Client" IsScript="true" />
 </ModConfig>

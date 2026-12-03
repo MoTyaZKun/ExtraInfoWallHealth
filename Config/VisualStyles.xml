@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Configuration>
+  <Settings>
+    <Setting Name="HudButtonStyle" Type="listString" Value="New">
+      <Values>
+        <Value Value="New" />
+        <Value Value="Legacy" />
+      </Values>
+    </Setting>
+  </Settings>
+</Configuration>
